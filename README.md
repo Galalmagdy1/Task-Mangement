@@ -86,5 +86,6 @@
 
 | User | Email | Password |
 | :--- | :--- | :--- |
-| **Account 1** | `yousef@gmail.com` | `Pass1234` |
-| **Account 2** | `ismail@gmail.com` | `Pass1234` |
+| **Account 1** | `Galal@gmail.com` | `Pass1234` |
+| **Account 2** | `yousef@gmail.com` | `Pass1234` |
+| **Account 3** | `ismail@gmail.com` | `Pass1234` |
